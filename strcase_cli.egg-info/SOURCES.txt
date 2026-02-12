@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+strcase/__init__.py
+strcase/cli.py
+strcase/converter.py
+strcase_cli.egg-info/PKG-INFO
+strcase_cli.egg-info/SOURCES.txt
+strcase_cli.egg-info/dependency_links.txt
+strcase_cli.egg-info/entry_points.txt
+strcase_cli.egg-info/requires.txt
+strcase_cli.egg-info/top_level.txt
